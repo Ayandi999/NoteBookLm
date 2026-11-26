@@ -4,7 +4,9 @@
   "type": "module",
   "private": true,
   "devDependencies": {
+    "@better-auth/cli": "^1.4.21",
     "@types/bun": "latest",
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.6",
     "drizzle-kit": "^1.0.0-rc.6",
@@ -24,6 +26,8 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.1",
+    "better-auth": "^1.7.28",
+    "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^1.0.0-rc.6",
     "express": "^5.3.0"
