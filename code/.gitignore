@@ -1,0 +1,105 @@
+# Dependencies
+node_modules
+node_modules/
+**/node_modules
+**/node_modules/
+**/node_modules/**
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Environment Variables
+.env
+.env*
+.env.*
+.env*.local
+*.env
+*.env.*
+**/.env
+**/.env*
+**/.env.*
+**/.env*.local
+**/*.env
+**/*.env.*
+# Allow example environment configuration templates
+!.env.example
+!**/.env.example
+
+# Next.js & Build Outputs
+.next
+.next/
+**/.next/
+**/.next/**
+out
+out/
+**/out/
+build
+build/
+**/build/
+dist
+dist/
+**/dist/
+
+# Debug and System Logs
+logs
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Testing & Coverage
+coverage
+coverage/
+**/coverage/
+*.lcov
+
+# Caches & Diagnostics
+.cache
+.cache/
+**/.cache/
+.eslintcache
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel & Turbo
+.vercel
+.vercel/
+**/.vercel/
+.turbo
+.turbo/
+**/.turbo/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor files
+.idea/
+**/.idea/
+.vscode/
+**/.vscode/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+# Temporary & Local files
+tmp
+tmp/
+**/tmp/
+temp
+temp/
+**/temp/
